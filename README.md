@@ -30,10 +30,8 @@ A conversational AI chatbot that lets you query SQL databases using plain Englis
 - [Installation](#-installation)
 - [Environment Variables](#-environment-variables)
 - [Usage](#-usage)
-- [Screenshots](#-screenshots)
 - [Future Scope](#-future-scope)
 - [Author](#-author)
-- [License](#-license)
 - [Acknowledgements](#-acknowledgements)
 
 ---
@@ -189,19 +187,6 @@ GROQ_API_KEY=your_api_key
 
 ---
 
-## 🖼️ Screenshots
-
-### Home / Chat Interface
-*(Add screenshot here)*
-
-### Database Selection
-*(Add screenshot here)*
-
-### Query Result Example
-*(Add screenshot here)*
-
----
-
 ## 🔮 Future Scope
 
 - [ ] 🐘 **PostgreSQL Support** — Extend database compatibility
@@ -226,12 +211,6 @@ Indian Institute of Information Technology (IIIT) Kota
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
-
----
-
-## 📜 License
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
 ---
 
